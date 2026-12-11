@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Anaya 👋
 
-<!--
-**code-a-what/code-a-what** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering undergraduate at NMIMS Indore. I build AI-integrated software.
 
-Here are some ideas to get you started:
+## Projects
+- **Agentic SOC Analyst**: phishing detection with LangGraph agents and FastAPI
+- **Mortality Risk Prediction** (ongoing): XGBoost with SHAP explanations
+- **Hand-Controlled Theremin**: gesture-controlled music with OpenCV and MediaPipe
+- **Campusly**: college social Android app with Java and Firebase
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+Python, Java, C++, JavaScript, React, Node.js, TensorFlow, MongoDB
+
+📫 anayadoneriya@gmail.com
